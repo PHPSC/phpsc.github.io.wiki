@@ -10,4 +10,4 @@ Os passos necessários para colaborar com o conteúdo são simples:
 * Atualize sua cópia de trabalho, com rebase
 * Envie suas atualizações e faça um pull request
 
-Após isso, alguém irá revisar seu conteúdo e efeutar (ou não) o merge,  pronto, você é mais um contribuidor do PHP-SC, obrigado :+1: 
+Após isso, alguém irá revisar seu conteúdo e efetuar (ou não) o merge,  pronto, você é mais um contribuidor do PHP-SC, obrigado :+1: 
