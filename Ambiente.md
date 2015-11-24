@@ -12,5 +12,3 @@ gem install jekyll github-pages sass
 ```
 jekyll serve -w
 ```
-
-### SASS
